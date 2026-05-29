@@ -36,10 +36,10 @@ figure('Name', 'Marcador de Puntos', 'NumberTitle', 'off');
 % Voltear verticalmente para que el plano cartesiano no la ponga de cabeza
 img_derecha = flipud(img); 
 
-% Pasar los límites centrados a imshow
+% Pasar los límites a imshow
 imshow(img_derecha, 'XData', limites_X, 'YData', limites_Y);
 
-% Configurar los ejes cartesianos normales (Y crece hacia arriba)
+% Configurar los ejes cartesianos normales (X crece hacia la derecha e Y crece hacia arriba)
 axis on;
 set(gca, 'YDir', 'normal'); 
 hold on;
